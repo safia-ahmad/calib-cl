@@ -1,0 +1,5 @@
+pair,n_seeds,mean_dBS,sd_dBS,n_own_effect_power80,n_pcam_effect_power80,n_own_effect_power90,n_pcam_effect_power90
+c17_0to3,5,0.0187,0.016,8.0,6,10.0,7
+c17_1to4,5,0.0008,0.0365,,18,,23
+c17_3to0,5,-0.0012,0.0142,,5,,6
+c17_4to1,5,-0.0149,0.0398,,21,,27
